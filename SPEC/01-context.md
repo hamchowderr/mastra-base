@@ -9,7 +9,7 @@ Every fork inherits: env loader, AIMock support, structured logging, Docker setu
 ## Owner's working model
 
 - **Build → educate → consult → resell.** The owner builds for themselves first, then delivers to clients. Templates must be reusable across many client projects with minimal adaptation.
-- **Multi-client, multi-VPS.** Each client gets their own Mastra deployment, often on a small VPS (Hetzner / DO / similar). This template targets that deployment shape.
+- **Multi-client, multi-VPS.** Each client gets their own Mastra deployment, often on a Hostinger KVM 2 VPS or similar. This template targets that deployment shape.
 - **Supabase-first.** Postgres for state, pgvector for RAG, signed URLs for file ops. Avoid alternative DBs unless a client specifically requires it.
 
 ## Decisions already made (do not relitigate)
